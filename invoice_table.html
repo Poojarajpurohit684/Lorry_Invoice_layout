@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        /* Page setup for Print */
+        @page {
+            size: legal ;
+            margin: 0;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        
+        .page-wrapper {
+            width: 8.5in;   /* Legal Width */
+height: 14in;   
+/* Legal Height */
+            /* width: 8.27in;
+            height: 13in;  */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background: white;
+            margin: auto;
+            padding: 0.1in;
+            box-sizing: border-box;
+        }
+
+        /* Each individual receipt section */
+        .receipt-section {
+            height: 32.5%; 
+            border: 1px dashed #777;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+            border-radius: 4px;
+        }
+
+        /* Background Colors */
+        .butter-yellow { background-color: #e9db17cb; }
+        .white-copy { background-color: #ffffff; }
+        .pink-copy { background-color: #9f004f64; }
+
+        /* Compact Logo Space */
+        .logo-space {
+            height: 2.5in;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 16px;
+            color: #333;
+            margin-bottom: auto;
+            border: 1px solid #0f1791;
+            background: rgba(255, 255, 255, 0.5);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            height: 100%;
+        }
+
+        th, td {
+            border: 1px solid #0f1791;
+            padding: 4px;
+            font-size: 10px;
+            vertical-align: top;
+        }
+
+        /* Header Row */
+        .top-header th {
+            background-color: #2c3e50;
+            color: #ffffff;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .section-title {
+            background-color: rgba(0, 0, 0, 0.05);
+            font-weight: bold;
+            font-size: 10px;
+            padding: 2px;
+            border-bottom: 1px solid #0f1791;
+        }
+
+        .freight-header th {
+            background-color: rgba(0, 0, 0, 0.1);
+            font-size: 10px;
+        }
+
+        .bold { font-weight: bold; }
+        .center { text-align: center; }
+        .notice-text { font-size: 9px; color: #c0392b; line-height: 1.1; }
+
+        .signature-row td {
+            height: 35px;
+            vertical-align: bottom;
+            font-weight: bold;
+        }
+
+        .data-cell {
+            background-color: rgba(255, 255, 255, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+<div class="page-wrapper">
+
+    <div class="receipt-section butter-yellow">
+        <div class="logo-space">COMPANY NAME/LOGO</div>
+        <table>
+            <tr class="top-header">
+                <th>FROM: SILVASSA</th>
+                <th>TO: SUBHAS NAGAR</th>
+                <th>G.R. NO.: 2334</th>
+                <th>DATE: 06-02-2026</th>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <div class="section-title">SCHEDULE OF DEMURRAGE</div>
+                    <div class="notice-text">Chargeable after 7 days @ Rs. 10/- per quintal per day.</div>
+                    <div class="bold">NOTICE:</div>
+                    <div style="font-size:9px">Consignment delivered to consignee or order.</div>
+                </td>
+                <td class="data-cell">
+                    <b>INCOME TAX PAN:</b> EKYPS3769C<br>
+                    <b>GSTIN:</b> 07EKYPS3769C1ZC<br>
+                    <b>GST PAID BY:</b> Consignor
+                </td>
+                <td class="data-cell">
+                    <div class="section-title">INSURANCE</div>
+                    Co: ________________<br>
+                    Policy: ____________
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <b>Consignor:</b> RAM RATNA WIRE LTD UNIT-3<br>
+                    GSTIN: 26AAACR2638C1ZR
+                </td>
+                <td colspan="2">
+                    <b>Consignee:</b> PERFECTION TRADING CO.<br>
+                    Subhash Nagar | GSTIN: 07ABHFP1973H1Z0
+                </td>
+            </tr>
+            <tr class="freight-header">
+                <th style="width:10%">Pkgs</th>
+                <th style="width:40%">Description & Packing</th>
+                <th style="width:20%">Weight (Chg)</th>
+                <th style="width:30%">Freight Calculation</th>
+            </tr>
+            <tr>
+                <td class="center bold">3</td>
+                <td class="center">C/WIRE (PALLET)</td>
+                <td class="center">615.00 Kg</td>
+                <td class="data-cell">
+                    Freight: ________ GST: ________<br>
+                    <b>TOTAL: ________________</b>
+                </td>
+            </tr>
+            <tr class="signature-row">
+                <td>Cashier Sign</td>
+                <td colspan="2" class="center">E-way Bill: 632053714409 / 622053714406</td>
+                <td class="center">Booking Clerk</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="receipt-section white-copy">
+        <div class="logo-space">COMPANY NAME/LOGO</div>
+        <table>
+            <tr class="top-header">
+                <th>FROM: SILVASSA</th>
+                <th>TO: SUBHAS NAGAR</th>
+                <th>G.R. NO.: 2334</th>
+                <th>DATE: 06-02-2026</th>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <div class="section-title">SCHEDULE OF DEMURRAGE</div>
+                    <div class="notice-text">Chargeable after 7 days @ Rs. 10/- per quintal per day.</div>
+                    <div class="bold">NOTICE:</div>
+                    <div style="font-size:9px">Consignment delivered to consignee or order.</div>
+                </td>
+                <td class="data-cell">
+                    <b>INCOME TAX PAN:</b> EKYPS3769C<br>
+                    <b>GSTIN:</b> 07EKYPS3769C1ZC<br>
+                    <b>GST PAID BY:</b> Consignee
+                </td>
+                <td class="data-cell">
+                    <div class="section-title">INSURANCE</div>
+                    Co: ________________<br>
+                    Policy: ____________
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <b>Consignor:</b> RAM RATNA WIRE LTD UNIT-3<br>
+                    GSTIN: 26AAACR2638C1ZR
+                </td>
+                <td colspan="2">
+                    <b>Consignee:</b> PERFECTION TRADING CO.<br>
+                    Subhash Nagar | GSTIN: 07ABHFP1973H1Z0
+                </td>
+            </tr>
+            <tr class="freight-header">
+                <th style="width:10%">Pkgs</th>
+                <th style="width:40%">Description & Packing</th>
+                <th style="width:20%">Weight (Chg)</th>
+                <th style="width:30%">Freight Calculation</th>
+            </tr>
+            <tr>
+                <td class="center bold">3</td>
+                <td class="center">C/WIRE (PALLET)</td>
+                <td class="center">615.00 Kg</td>
+                <td class="data-cell">
+                    Freight: ________ GST: ________<br>
+                    <b>TOTAL: ________________</b>
+                </td>
+            </tr>
+            <tr class="signature-row">
+                <td>Cashier Sign</td>
+                <td colspan="2" class="center">E-way Bill: 632053714409 / 622053714406</td>
+                <td class="center">Booking Clerk</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="receipt-section pink-copy">
+        <div class="logo-space">COMPANY NAME/LOGO </div>
+        <table>
+            <tr class="top-header">
+                <th>FROM: SILVASSA</th>
+                <th>TO: SUBHAS NAGAR</th>
+                <th>G.R. NO.: 2334</th>
+                <th>DATE: 06-02-2026</th>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <div class="section-title">SCHEDULE OF DEMURRAGE</div>
+                    <div class="notice-text">Chargeable after 7 days @ Rs. 10/- per quintal per day.</div>
+                    <div class="bold">NOTICE:</div>
+                    <div style="font-size:9px">Consignment delivered to consignee or order.</div>
+                </td>
+                <td class="data-cell">
+                    <b>INCOME TAX PAN:</b> EKYPS3769C<br>
+                    <b>GSTIN:</b> 07EKYPS3769C1ZC<br>
+                    <b>GST PAID BY:</b> TBB
+                </td>
+                <td class="data-cell">
+                    <div class="section-title">INSURANCE</div>
+                    Co: ________________<br>
+                    Policy: ____________
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <b>Consignor:</b> RAM RATNA WIRE LTD UNIT-3<br>
+                    GSTIN: 26AAACR2638C1ZR
+                </td>
+                <td colspan="2">
+                    <b>Consignee:</b> PERFECTION TRADING CO.<br>
+                    Subhash Nagar | GSTIN: 07ABHFP1973H1Z0
+                </td>
+            </tr>
+            <tr class="freight-header">
+                <th style="width:10%">No.of Pkgs</th>
+                <th style="width:40%">Description & Packing</th>
+                <th style="width:20%">Weight (Chg)</th>
+                <th style="width:30%">Freight Calculation</th>
+            </tr>
+            <tr>
+                <td class="center bold">3</td>
+                <td class="center">C/WIRE (PALLET)</td>
+                <td class="center">615.00 Kg</td>
+                <td class="data-cell">
+                    Freight: ________ GST: ________<br>
+                    <b>TOTAL: ________________</b>
+                </td>
+            </tr>
+            
+            <tr class="signature-row">
+                <td>Cashier Sign</td>
+                <td colspan="2" class="center">E-way Bill: 632053714409 / 622053714406</td>
+                <td class="center">Booking Clerk</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>
